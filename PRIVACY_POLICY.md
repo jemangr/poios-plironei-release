@@ -1,16 +1,16 @@
 # Privacy Policy — Ποιος Πληρώνει; (`poios-plironei`)
 
-**Effective Date:** November 20, 2026  
+**Effective Date:** November 28, 2026  
 **Developer:** Giannis Oikonomakis ([jemangr.app](https://jemangr.app/el/))
 
-## 100% On-Device & Zero Data Collection
+## 100% On-Device Gameplay & Zero Account Tracking
 
-**Ποιος Πληρώνει;** runs completely locally on your Android device or web browser.
+**Ποιος Πληρώνει;** (`app.jemangr.poiosplironei`) processes all gameplay locally on your Android device or web browser.
 
-* **No Account & No Servers:** We do not collect, transmit, store, or sell any personal data, touch coordinates, or generated images on external servers.
-* **No Ads, Analytics, or Trackers:** Zero third-party advertising SDKs, analytics scripts, or tracking cookies are included.
-* **Local Preferences Only:** Settings (sound mute, haptics toggle, fake-outs toggle, last selected mode, custom bet text, and last update check timestamp) are stored strictly in `localStorage` on your device.
-* **Optional Update Check:** When checking for a new version (automatically every 6+ hours or manually in Settings), the app only performs a read-only HTTPS GET request to GitHub (`version.json` / latest release metadata) without sending any personal identifiers.
+* **No Account & No Game Telemetry Servers:** We do not collect, transmit, store, or sell personal gameplay data, touch coordinates, or generated 9:16 images on our servers.
+* **Local Preferences Only:** Settings (language, sound mute, haptics, fake-outs toggle, selected theme, custom bet text, Pro unlock status, and update check timestamp) are stored strictly in `localStorage` on your device.
+* **Advertising & Consent (Android):** The Android app supports optional rewarded videos and frequency-capped interstitials via Google AdMob (`@capacitor-community/admob`) with Google User Messaging Platform (UMP) GDPR consent where required. You can opt out or remove advertising via the optional **Party Pass Pro** unlock (Google Play Billing).
+* **Optional Update Check:** When checking for a new version (manually in Settings or periodically), the app performs a read-only HTTPS GET request to GitHub (`version.json` / latest release metadata) without sending personal identifiers.
 
 ## Contact
 Portfolio & Support: [https://jemangr.app/el/](https://jemangr.app/el/)
