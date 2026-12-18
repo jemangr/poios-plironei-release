@@ -1,7 +1,7 @@
 {
-  "version": "1.2.0",
-  "tag": "v1.2.0",
+  "version": "1.2.1",
+  "tag": "v1.2.1",
   "apkUrl": "https://github.com/jemangr/poios-plironei-release/releases/latest/download/poios-plironei.apk",
-  "releaseUrl": "https://github.com/jemangr/poios-plironei-release/releases/tag/v1.2.0",
-  "notes": "v1.2.0: 3D Blender Cafe/Taverna/Bar tables, Tesla arcs, multi-loser mode (1/2/3), full bilingual EL+EN support, Party Pass Pro."
+  "releaseUrl": "https://github.com/jemangr/poios-plironei-release/releases/tag/v1.2.1",
+  "notes": "v1.2.1: no 18+ app promos inside the game."
 }
